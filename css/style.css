@@ -154,7 +154,6 @@ a{color:inherit}
 .dropcap::first-letter{font-family:var(--serif);font-weight:700;font-size:3.3em;float:left;line-height:.92;padding:4px 14px 0 0;color:var(--green-700)}
 .story-quote{margin:40px 0 0;padding:30px 34px;border-left:3px solid var(--gold);background:rgba(255,255,255,.6)}
 .story-quote blockquote{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(21px,2.1vw,28px);line-height:1.6;letter-spacing:.04em;color:var(--green-800)}
-.story-quote figcaption{margin-top:12px;font-size:13px;letter-spacing:.2em;color:#7a8a7c}
 
 .timeline{list-style:none;margin:0;padding:0 0 0 6px;position:relative}
 .timeline::before{content:"";position:absolute;left:14px;top:12px;bottom:18px;width:1px;background:linear-gradient(180deg,var(--gold),rgba(201,163,74,.15))}
